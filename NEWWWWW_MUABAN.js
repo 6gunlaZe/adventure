@@ -14,7 +14,7 @@ const TRASH_ITEMS = [
   "lostearring", "lspores", "maceofthedead", "merry", "mittens", "mittens1111","helmet1","helmet","shield","bowofthedead","cave_locktooth","glolipop","woodensword","hbow",
   "mushroomstaff", "oozingterror", "ornamentstaff", "pants", "pants1", "partyhat","pclaw", "phelmet", "pinkie", "pmace", "pmaceofthedead", "poker", "pouchbow111",
   "pumpkinspice", "quiver", "rednose", "reefglass", "rfangs", "ringsj","santasbelt", "seashell", "shoes", "shoes1", "skates", "skullamulet", "slimestaff",
-  "smoke", "smush", "snowball111", "snowflakes", "spear", "spikedhelmet","sshield", "sstinger", "staffofthedead", "stinger", "svenom",
+  "smoke", "smush", "snowball111", "snowflakes", "spear", "spikedhelmet","sshield", "sstinger", "staffofthedead", "stinger", "svenom","dexring","intring","strring",
   "swifty", "sword", "swordofthedead", "t2bow", "t2quiver", "talkingskull", "throwingstars","tombkey", "tshirt0", "tshirt1", "tshirt2", "tshirt3", "vboots", "vgloves", "vitring",
   "vitscroll", "wbasher", "wcap", "wbreeches", "wgloves", "whiteegg", "wshoes","wattire", "warmscarf", "xmace", "xmashat", "xmaspants", "xmasshoes", "xmassweater"
 ];
@@ -385,8 +385,8 @@ var upgradeWhitelistVIPP = {
 
 const COMPOUND_RULES = [  
     { items: ["dexamulet","stramulet","intamulet","orbofstr","orbofdex"], rules: [{ levels: [0,], scroll: null, offering: null }, { levels: [1,2], scroll: "cscroll1", offering: null }, { levels: [3], scroll: "cscroll1", offering: "offeringp" },  ] },
-    { items: ["vitearring","intearring","dexbelt","strring"], rules: [{ levels: [0], scroll: null, offering: null }, { levels: [1], scroll: "cscroll1", offering: null }, ] },
-    { items: ["dexring","intring","strring1111",], rules: [{ levels: [0], scroll: null, offering: null }, { levels: [1,2,3], scroll: "cscroll1", offering: null }, ] },
+    { items: ["vitearring","dexbelt","intearring"], rules: [{ levels: [0], scroll: null, offering: null }, { levels: [1], scroll: "cscroll1", offering: null }, ] },
+    //{ items: ["dexring","intring","strring",], rules: [{ levels: [0], scroll: null, offering: null }, { levels: [1,2,3], scroll: "cscroll1", offering: null }, ] },
     { items: ["emberseal","glacierseal","venomband"], rules: [{ levels: [0,], scroll: null, offering: null }, { levels: [1], scroll: "cscroll1", offering: null },  ] },
     { items: ["cring","cearring"], rules: [{ levels: [0], scroll: "cscroll1", offering: null },  { levels: [1], scroll: "cscroll1", offering: null }, { levels: [2,3], scroll: "cscroll1", offering: "offeringp" },   ] },
     { items: ["dexearring","strbelt","intbelt","strearring"], rules: [{ levels: [0], scroll: null, offering: null }, { levels: [1,2], scroll: "cscroll1", offering: null }, { levels: [3], scroll: "cscroll1", offering: "offeringp" },  ] },
