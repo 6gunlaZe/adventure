@@ -36,7 +36,7 @@ const IDLE_TIME_LIMIT = 6000; // 6s không hoạt động nâng cấp gì sẽ r
 const craftList = ["gloampendant","computer", "cloverstud","moonshardearring","carrotsword","basketofeggs","emberseal","glacierseal","venomband","windbelt","mossheart","rod","ratworkcoat","wingedboots"];
 
 //Danh sách đổi quà tự động
-const EXCHANGE = { anniversarygift: 1, armorbox: 1, basketofeggs: 1, brownenvelope: 1, candycane: 1, candypop: 10, candy0: 1, marketparcel: 1, candy1: 1,
+const EXCHANGE = { anniversarygift: 1, armorbox: 1, basketofeggs: 1, brownenvelope: 1, candycane1111: 1, candypop: 10, candy0: 1, marketparcel: 1, candy1: 1,
 				  gem0: 1, gem1: 1, gift0: 1, goldenegg: 1, lostearring: 1, mistletoe111: 1, ornament: 20, seashell: 20, troll: 1, weaponbox: 1, xbox: 1 };
 
 // Danh sách các item KHÔNG ĐƯỢC RÚT TỪ BANK để chế (chỉ dùng nếu có sẵn trong túi)
