@@ -10,7 +10,7 @@ const TRASH_ITEMS = [
 "basher", "beewings", "blade1111", "broom11", "bunnyelixir","cake", "candycandesword", "cape", "carrotsword", "carrotsword1111", "cave_reedscythe","homecominghelm","homecomingcoat","homecomingcape",
   "cclaw", "coat", "coat1", "crabclaw", "cupid", "dagger", "daggerofthedead", "dstones", "eears", "ecape11", "eggnog","elixirdex0", "elixirdex1", "elixirdex2", "elixirint0", "elixirint1", "elixirint2",
   "elixirpnres", "elixirstr0", "elixirstr1", "elixirstr2", "elixirvit0", "elixirvit1","elixirvit2", "epyjamas", "eslippers", "fieldgen0", "fireblade1111", "firecrackers","candleward",
-  "frankypants", "frogt", "gbow", "gloves", "gloves1", "gphelmet", "hammer","harmor", "hboots", "hgloves", "hhelmet", "hpamulet", "hpants", "hpbelt","mcape","lantern",
+  "frankypants", "frogt", "gbow", "gloves", "gloves1", "gphelmet", "hammer","harmor", "hboots", "hgloves", "hhelmet", "hpamulet", "hpants", "hpbelt","mcape","lantern","candycanesword",
   "lostearring", "lspores", "maceofthedead", "merry", "mittens", "mittens1111","helmet1","helmet","shield","bowofthedead","cave_locktooth","glolipop","woodensword","hbow",
   "mushroomstaff", "oozingterror", "ornamentstaff", "pants", "pants1", "partyhat","pclaw", "phelmet", "pinkie", "pmace", "pmaceofthedead", "poker", "pouchbow111",
   "pumpkinspice", "quiver", "rednose", "reefglass", "rfangs", "ringsj","santasbelt", "seashell", "shoes", "shoes1", "skates", "skullamulet", "slimestaff",
@@ -37,7 +37,7 @@ const craftList = ["gloampendant","computer", "cloverstud","moonshardearring","c
 
 //Danh sách đổi quà tự động
 const EXCHANGE = { anniversarygift: 1, armorbox: 1, basketofeggs: 1, brownenvelope: 1, candycane: 1, candypop: 10, candy0: 1, marketparcel: 1, candy1: 1,
-				  gem0: 1, gem1: 1, gift0: 1, goldenegg: 1, lostearring: 1, mistletoe: 1, ornament: 20, seashell: 20, troll: 1, weaponbox: 1, xbox: 1 };
+				  gem0: 1, gem1: 1, gift0: 1, goldenegg: 1, lostearring: 1, mistletoe111: 1, ornament: 20, seashell: 20, troll: 1, weaponbox: 1, xbox: 1 };
 
 // Danh sách các item KHÔNG ĐƯỢC RÚT TỪ BANK để chế (chỉ dùng nếu có sẵn trong túi)
  const blackListCraftFromBank = ["essenceoffire", "smoke", "mbones","spidersilk"];
