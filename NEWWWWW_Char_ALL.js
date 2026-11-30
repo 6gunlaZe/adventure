@@ -2494,6 +2494,17 @@ if (!Viecquantrong)
     if (isDoingDungeon) return;
 
 
+    if (parent?.S?.holidayseason && !character?.s?.holidayspirit) {
+        if (!smart.moving) {
+            smart_move({ to: "town" }, () => {
+                parent.socket.emit("interaction",{type:"newyear_tree"});
+            });
+        }
+		return;
+    }
+
+
+	
 
     // --- ĐỌC CONFIG CỦA NHÂN VẬT CHO LOGIC CHẠY VÒNG TRÒN ---
     const myConfig = CHAR_CONFIG[character.name] || {};
