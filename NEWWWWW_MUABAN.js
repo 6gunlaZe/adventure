@@ -3482,6 +3482,7 @@ function has_easy_win_chance(cipher) {
 
 async function witch_cipher_step() {
     var cipher = server.status.witchcipher;
+	if (busy ) return; // khi đang làm công việc khác thì tạm ngưng
     if (!cipher || !cipher.live || !character.witchcipher || smart.moving) return;
     if (!character.witchcipher.mixes_left) return;
 
