@@ -1076,6 +1076,10 @@ function should_store_item(item, kept_counts = {}) {
         }
         return false; // Level 0 -> Giữ lại túi
     }
+
+    // 6. Không cất nguyên liệu sự kiện khi đang diễn ra
+    if (server.status?.witchcipher?.live && NAMES.includes(item.name)) return false;
+	
 	
     return true;
 }
