@@ -362,7 +362,7 @@ var upgradeWhitelistVIPP = {
 	group_weapon: ["bowofthedead1111","crossbow","oozingterror11111"],
 	group_weapon1: ["firestars"],
 	group_weapon2: ["spikedhelmet11"],
-	group_weapon3: ["bcape"],
+	group_weapon3: ["bcape111"],
 	group_weapon4: ["alloyquiver"],
 	group_weapon5: ["bataxe"],
 
