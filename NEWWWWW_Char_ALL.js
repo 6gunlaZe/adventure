@@ -367,6 +367,11 @@ function sortMonstersByPriority(monsterList) {
         const bCursed = !!b.s?.cursed;
         if (aCursed !== bCursed) return aCursed ? -1 : 1;
 
+        // 3.5. Ưu tiên Debuff: Quái bị "hexed"
+        const aHexed = !!a.s?.hexed;
+        const bHexed = !!b.s?.hexed;
+        if (aHexed !== bHexed) return aHexed ? -1 : 1;
+		
         // 4. Ưu tiên Debuff: Quái bị "marked" (Hunter's Mark)
         const aMarked = !!a.s?.marked;
         const bMarked = !!b.s?.marked;
