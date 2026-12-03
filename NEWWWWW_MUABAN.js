@@ -517,7 +517,7 @@ function on_cm(sender, data) {
     // 3. XỬ LÝ ĐƯA VÀO HÀNG CHỜ QUEUE (Các dịch vụ Merchant thông thường)
     // =========================================================================
     if (!data?.command) return;
-
+	
     if (character.esize < 4) {
     const blockedCommands = ["full", "hp", "mp"];
     // Xóa các lệnh full, hp, mp đang nằm trong hàng chờ queue1
@@ -529,8 +529,8 @@ function on_cm(sender, data) {
     }
     }
 
-	
-	
+    if (server.status?.witchcipher?.live && character.esize > 0) return; // chặn lệnh khi có even
+
     const config = SERVICES[data.command];
 
     if (!config) {
@@ -3497,7 +3497,9 @@ async function witch_cipher_step() {
             await retrieveFromBank(itemName, 10);
         }
     }
-
+	
+   if (locate_item("witchparcel") === -1)  await retrieveFromBank("witchparcel", 1); //lấy 1 hộp ra sẵn lỡ full túi
+	
     // Chặn nếu vẫn còn món nào chưa có trong túi
     const hasAll = NAMES.every((itemName) => locate_item(itemName) !== -1);
     if (!hasAll) return;
