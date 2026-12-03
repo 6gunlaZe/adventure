@@ -16,7 +16,7 @@ const PARTY = ["haiz", "6gunlaZe", "nhiY", "Ynhi","LyThanhThu","kxsights","MuaBa
 const MERCHANT = "MuaBan";
 const EXCLUDE = new Set([
     "elixirfires","hotchocolate","elixirluck","hboots","cryptkey","hpot0","mpot0","hpot1","mpot1","luckbooster","goldbooster","xpbooster","pumpkinspice","confetti","spidersilk",
-    "elixirint0","elixirstr0","elixirdex0","elixirint1","elixirstr1","elixirdex1","elixirint2","elixirstr2","elixirdex2","handofmidas","basher","cipherdraught",
+    "elixirint0","elixirstr0","elixirdex0","elixirint1","elixirstr1","elixirdex1","elixirint2","elixirstr2","elixirdex2","basher","cipherdraught",
     "frozenkey","spiderkey","poison","pants","coat","mittens","supermittens","snowball","xptome","tracker","crossbow","jacko","pouchbow","orbg"
 ]);
 
@@ -3798,7 +3798,7 @@ const EQUIPMENT_SETS = {
         ],
         gold: [
 
-        { itemName: "handofmidas", slot: "gloves", level: 8 },  
+        { itemName: "handofmidas", slot: "gloves", level: 8, l: "l" },  
         { itemName: "horsecapeg", slot: "cape", level: 9, l: "l" },  
         { itemName: "nightmarketsash", slot: "belt", l: "l" },
         { itemName: "goldring", slot: "ring1", l: "l"  },
