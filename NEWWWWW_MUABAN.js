@@ -2511,6 +2511,7 @@ function secondhands_handler(event) {
 
 // Check Ponty
 function checkPonty() {
+	if (server.status?.witchcipher?.live) return;
     if (is_moving(character) || character.esize < 0 || character.gold < 15000000 ) return;
     if (character.map !== "main") return;
     if (distance(character, { x: 0, y: 0 }) >= 400) return;
