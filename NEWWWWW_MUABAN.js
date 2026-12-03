@@ -8,7 +8,7 @@ const LEADER = "haiz";
 // Danh sách item rác sẽ tự động bán
 const TRASH_ITEMS = [
 "basher", "beewings", "blade1111", "broom11", "bunnyelixir","cake", "candycandesword", "cape", "carrotsword", "carrotsword1111", "cave_reedscythe","homecominghelm","homecomingcoat","homecomingcape",
-  "cclaw", "coat", "coat1", "crabclaw", "cupid", "dagger", "daggerofthedead", "dstones", "eears", "ecape11", "eggnog","elixirdex0", "elixirdex1", "elixirdex2", "elixirint0", "elixirint1", "elixirint2",
+  "cclaw", "coat", "coat1", "crabclaw", "cupid", "dagger", "daggerofthedead11", "dstones", "eears", "ecape11", "eggnog","elixirdex0", "elixirdex1", "elixirdex2", "elixirint0", "elixirint1", "elixirint2",
   "elixirpnres", "elixirstr0", "elixirstr1", "elixirstr2", "elixirvit0", "elixirvit1","elixirvit2", "epyjamas", "eslippers", "fieldgen0", "fireblade1111", "firecrackers","candleward",
   "frankypants", "frogt", "gbow", "gloves", "gloves1", "gphelmet", "hammer","harmor", "hboots", "hgloves", "hhelmet", "hpamulet", "hpants", "hpbelt","mcape","lantern","candycanesword",
   "lostearring", "lspores", "maceofthedead", "merry", "mittens", "mittens1111","helmet1","helmet","shield","bowofthedead","cave_locktooth","glolipop","woodensword","hbow",
@@ -354,7 +354,7 @@ var upgradeWhitelistVIPP = {
 	group_basic01: ["firebow","fireblade","firestaff","cave_mothsteps","cave_counterweight"],	
 	group_basic02: ["gcape","eslippers11","ecape","cave_tunnelaxe111","ratworkcoat"],	
 	group_basic03: ["mittens111","shield111",],	
-	group_basic04: ["angelwings","froststaff","daggerofthedead1111","tshirt4"],
+	group_basic04: ["angelwings","froststaff","daggerofthedead","tshirt4"],
 	group_basic05: ["wingedboots"],	
 	group_basic06: ["pants","coat","blade11","helmet1111","waxe"],
 	group_basic07: ["pouchbow"],	
