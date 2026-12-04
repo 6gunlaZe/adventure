@@ -352,7 +352,7 @@ var upgradeWhitelistVIPP = {
 	group_basic: ["ololipop",],
 	group_basic00: ["ololipop111","broom"],
 	group_basic01: ["firebow11","fireblade","firestaff","cave_mothsteps","cave_counterweight"],	
-	group_basic02: ["gcape","eslippers11","ecape","cave_tunnelaxe111","ratworkcoat"],	
+	group_basic02: ["gcape111","eslippers11","ecape","cave_tunnelaxe111","ratworkcoat"],	
 	group_basic03: ["mittens111","shield111",],	
 	group_basic04: ["angelwings","froststaff","daggerofthedead","tshirt4"],
 	group_basic05: ["wingedboots"],	
@@ -406,7 +406,7 @@ const COMPOUND_RULES = [
 const PONTY_EXTRA_ITEMS = [
   "anniversarygift", "bataxe", "bcandle", "bfangamulet", "bwing","candy0", "candy1", "candycane", "carrot", "cdarktristone", "confetti","ashleaf","rattail","essenceoffrost",
   "crossbow", "cryptkey", "cshell", "dexbelt", "dexearring", "ectoplasm", "egg0","egg1", "egg2", "egg3", "egg4", "egg5", "egg6", "egg7", "egg8", "embercore",
-  "essenceofether", "essenceofgreed", "fallen", "fireblade", "firecrackers", "fury","gcape", "gem0", "gslime", "harbringer", "ijx", "ink", "intbelt",
+  "essenceofether", "essenceofgreed", "fallen", "fireblade", "firecrackers", "fury", "gem0", "gslime", "harbringer", "ijx", "ink", "intbelt",
   "mistletoe", "ololipop", "ornament", "powerglove", "rabbitsfoot", "scythe","slice_blueberry", "slice_citrus", "slice_honey", "slice_nightberry", "slice_strawberry",
   "snakefang", "starkillers", "strbelt", "suckerpunch", "supermittens", "tshirt9", "vdagger", "vhammer", "vitearring", "voidthread","mbones",
   "weaponbox", "wbookhs", "x0", "x1", "x2", "x3", "x4", "x5", "x6", "x7", "x8","xarmor", "xgloves", "xhelmet","snakeoil","bandages","pstem","scroll4","canopener","scorpionseal"
