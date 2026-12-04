@@ -3572,7 +3572,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "vorb", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 			
@@ -3590,7 +3590,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 			
@@ -3608,7 +3608,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 			
@@ -3626,7 +3626,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 			
@@ -3644,7 +3644,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
        // { itemName: "crookedkey", slot: "earring1", l: "s"  },
        // { itemName: "crookedkey", slot: "earring2", l: "l"  },
@@ -3663,7 +3663,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 			
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 
@@ -3693,7 +3693,7 @@ const EQUIPMENT_SETS = {
 			
         { itemName: "cave_loaded_die", slot: "orb", l: "l" },
 
-        { itemName: "dexearring", slot: "earring1", l: "u"  },
+        { itemName: "mummyhex", slot: "earring1", l: "l"  },
         { itemName: "dexearring", slot: "earring2", l: "l"  },
         { itemName: "paleclaw", slot: "amulet", l: "l"},
 			
