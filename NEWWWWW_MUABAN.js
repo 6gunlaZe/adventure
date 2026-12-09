@@ -65,7 +65,7 @@ const autoSellToMerchItems = [
     { name: "alloyquiver", price: 990000 },
 	
 ];
-const autoBuyFromMerchItems = [
+const autoBuyFromMerchItems = [   
     { name: "offeringp", price: 3600000 },
     { name: "monstertoken", price: 500005 },
 	
@@ -74,6 +74,7 @@ const autoBuyFromMerchItems = [
     { name: "slice_honey", price: 420000 },
     { name: "slice_citrus", price: 220000 },
     { name: "slice_strawberry", price: 220000 },
+    { name: "carrot", price: 20000 },
     { name: "marketparcel", price: 120000 },
     { name: "ololipop", price: 220000 },
 ];
