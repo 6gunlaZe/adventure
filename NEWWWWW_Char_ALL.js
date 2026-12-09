@@ -14,11 +14,18 @@ let timeDELAYtokill = 6.0444;  // mặc định là 2.3444 ngày
 const LEADER = "haiz";
 const PARTY = ["haiz", "6gunlaZe", "nhiY", "Ynhi","LyThanhThu","kxsights","MuaBan"];
 const MERCHANT = "MuaBan";
+
+// Không giửi các item này cho nhân vật thương gia
 const EXCLUDE = new Set([
-    "elixirfires","hotchocolate","elixirluck","hboots","cryptkey","hpot0","mpot0","hpot1","mpot1","luckbooster","goldbooster","xpbooster","pumpkinspice","confetti","spidersilk",
+    "elixirfires","hotchocolate","elixirluck","hboots","hpot0","mpot0","hpot1","mpot1","luckbooster","goldbooster","xpbooster","pumpkinspice","confetti","spidersilk",
     "elixirint0","elixirstr0","elixirdex0","elixirint1","elixirstr1","elixirdex1","elixirint2","elixirstr2","elixirdex2","basher","cipherdraught",
-    "frozenkey","spiderkey","poison","pants","coat","mittens","supermittens","snowball","xptome","tracker","crossbow","jacko","pouchbow","orbg"
+    "poison","pants","coat","mittens","supermittens","snowball","xptome","tracker","crossbow","jacko","pouchbow","orbg"
 ]);
+const LEADER_EXCLUDE = new Set([
+    "frozenkey","cryptkey","spiderkey",
+]);
+
+
 
 // Các quái được phép tấn công gồm các phân loại sau
 const SUPER_BOSSES = ["greenjr","jr","goldenbot","stompy","paledino","mimic","manyeye","goldenbat","a5","a4"]; // các quái Siêu cấp ưu tiên đánh trước 
@@ -2725,7 +2732,7 @@ setInterval(() => {
 
         for (let i = 0; i < 42; i++) {
             const item = character.items[i];
-            if (item && !EXCLUDE.has(item.name) && !item.l && !item.s) {
+            if (item && !EXCLUDE.has(item.name) && !(character.name === LEADER && LEADER_EXCLUDE.has(item.name)) && !item.l && !item.s) {
                 send_item(m.id, i, item.q ?? 1);
             }
         }
@@ -2742,7 +2749,7 @@ setInterval(() => {
 
             for (let i = 0; i < 42; i++) {
                 const item = character.items[i];
-                if (item && !EXCLUDE.has(item.name) && !item.l && !item.s) {
+                if (item && !EXCLUDE.has(item.name) && !(character.name === LEADER && LEADER_EXCLUDE.has(item.name)) && !item.l && !item.s) {
                     send_item(backup.id, i, item.q ?? 1);
                 }
             }
