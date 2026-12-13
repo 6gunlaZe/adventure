@@ -3497,8 +3497,8 @@ async function witch_cipher_step() {
     // 1. Lấy nguyên liệu từ bank ra sớm để sẵn sàng trong túi
     for (const itemName of NAMES) {
         if (locate_item(itemName) === -1) {
-            await retrieveFromBank(itemName, 20);
 			if (character.esize < 4) return;
+            await retrieveFromBank(itemName, 20);
         }
     }
 	
