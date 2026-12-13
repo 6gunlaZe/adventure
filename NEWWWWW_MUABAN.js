@@ -1081,7 +1081,7 @@ function should_store_item(item, kept_counts = {}) {
     }
 
     // 6. Không cất nguyên liệu sự kiện khi đang diễn ra
-    if (server.status?.witchcipher?.live && NAMES.includes(item.name)) return false;
+    if (server.status?.witchcipher?.live && NAMESnobank.includes(item.name)) return false;
 	
 	
     return true;
@@ -3414,7 +3414,7 @@ function service_lure(req) {
 
 /////////////// LOGIC EVEN witchcipher
 
-
+var NAMESnobank = ["verdantspore", "frostscale", "embercoal", "gloomfeather","witchparcel"];
 var NAMES = ["verdantspore", "frostscale", "embercoal", "gloomfeather"];
 
 function fits(cipher, n) {
