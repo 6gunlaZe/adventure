@@ -532,7 +532,7 @@ function on_cm(sender, data) {
     }
     }
 
-    if (server.status?.witchcipher?.live && character.esize > 0) return; // chặn lệnh khi có even
+	if (server.status?.witchcipher?.phase === "brewing" && character.witchcipher?.mixes_left > 0 && character.esize > 0) return; // chặn lệnh khi đang brewing
 
     const config = SERVICES[data.command];
 
