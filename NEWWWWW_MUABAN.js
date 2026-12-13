@@ -355,7 +355,7 @@ var upgradeWhitelistVIPP = {
 	group_basic01: ["firebow11","fireblade","firestaff","cave_mothsteps","cave_counterweight"],	
 	group_basic02: ["gcape111","eslippers11","ecape","cave_tunnelaxe111","ratworkcoat"],	
 	group_basic03: ["mittens111","shield111",],	
-	group_basic04: ["angelwings","froststaff","daggerofthedead","tshirt4"],
+	group_basic04: ["angelwings11","froststaff11","daggerofthedead","tshirt4"],
 	group_basic05: ["wingedboots"],	
 	group_basic06: ["pants","coat","blade11","helmet1111","waxe"],
 	group_basic07: ["pouchbow"],	
