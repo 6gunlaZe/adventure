@@ -3499,11 +3499,11 @@ async function witch_cipher_step() {
     for (const itemName of NAMES) {
         if (locate_item(itemName) === -1) {
 			if (character.esize < 4) return;
-            await retrieveFromBank(itemName, 20);
+            await retrieveFromBank(itemName, 9999);
         }
     }
 	
-   if (locate_item("witchparcel") === -1)  await retrieveFromBank("witchparcel", 1); //lấy 1 hộp ra sẵn lỡ full túi
+   if (locate_item("witchparcel") === -1)  await retrieveFromBank("witchparcel", 9999); //lấy 1 stack hộp ra sẵn lỡ full túi
 	
     // Chặn nếu vẫn còn món nào chưa có trong túi
     const hasAll = NAMES.every((itemName) => locate_item(itemName) !== -1);
