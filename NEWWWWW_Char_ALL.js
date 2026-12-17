@@ -8,7 +8,7 @@ let solobscorpion = false; // Bật lên khi chỉ cho haiz fram để lấy x3 
 let severHOME = false;  //HIỆN TẠI HOME LÀ EU I // lưu trạng thái để tránh đi hầm ngục crypt nhiều sever khác nhau ngoài EU I, trừ khi máy chủ game reset cứng.
 
 // Cài đặt hầm ngục Crypt
-const startFrom = new Date("2026-11-07");  // Mốc thời gian lựa chọn key 
+const startFrom = new Date("2026-12-07");  // Mốc thời gian lựa chọn key 
 let timeDELAYtokill = 6.0444;  // mặc định là 2.3444 ngày
 
 const LEADER = "haiz";
