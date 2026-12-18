@@ -5529,7 +5529,7 @@ async function useAdvancedAttack() {
 
     // 3. Tiến lại gần nếu ngoài tầm đánh
     if (!is_in_range(currentTarget)) {
-        if (!character.moving) {
+        if (!character.moving && !smart.moving) {
             move(
                 character.x + (currentTarget.x - character.x) / 2,
                 character.y + (currentTarget.y - character.y) / 2
